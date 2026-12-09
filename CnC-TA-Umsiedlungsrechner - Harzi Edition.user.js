@@ -4,7 +4,7 @@
 // @version      1.0.5
 // @description  Berechnet Umsiedlungsstufe, nächste Verlegung und Stufenabbau
 // @author       Harzi
-// @license       Harzi Harzi Free Use License
+// @license       Harzi Free Use License
 // @match        https://*.alliances.commandandconquer.com/*/index.aspx*
 // @downloadURL  https://raw.githubusercontent.com/Harzi66/CnC-TA-Umsiedlungsrechner-Harzi-Edition/main/CnC-TA-Umsiedlungsrechner%20-%20Harzi%20Edition.user.js
 // @updateURL    https://raw.githubusercontent.com/Harzi66/CnC-TA-Umsiedlungsrechner-Harzi-Edition/main/CnC-TA-Umsiedlungsrechner%20-%20Harzi%20Edition.user.js
